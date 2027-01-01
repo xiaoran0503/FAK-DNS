@@ -5976,6 +5976,7 @@ https://adguard.dns.ac0.top/dns-query
 [/5dfp.com/]quic://dns.alidns.com/dns-query
 [/5dfsd2.com/]quic://dns.alidns.com/dns-query
 [/5dgz.com/]quic://dns.alidns.com/dns-query
+[/5dinc.com/]quic://dns.alidns.com/dns-query
 [/5ding.com/]quic://dns.alidns.com/dns-query
 [/5dmail.net/]quic://dns.alidns.com/dns-query
 [/5dplay.net/]quic://dns.alidns.com/dns-query
@@ -9141,6 +9142,7 @@ https://adguard.dns.ac0.top/dns-query
 [/advance.ai/]quic://dns.alidns.com/dns-query
 [/advanced-microsemi.com/]quic://dns.alidns.com/dns-query
 [/advanced-pneumatics.com/]quic://dns.alidns.com/dns-query
+[/advantagex.co/]quic://dns.alidns.com/dns-query
 [/advertcn.com/]quic://dns.alidns.com/dns-query
 [/adveteran.com/]quic://dns.alidns.com/dns-query
 [/advich.com/]quic://dns.alidns.com/dns-query
@@ -9288,6 +9290,7 @@ https://adguard.dns.ac0.top/dns-query
 [/agelocer.com/]quic://dns.alidns.com/dns-query
 [/agenge.com/]quic://dns.alidns.com/dns-query
 [/agenow.com/]quic://dns.alidns.com/dns-query
+[/agentos-worker.net/]quic://dns.alidns.com/dns-query
 [/agentscope.io/]quic://dns.alidns.com/dns-query
 [/agentyun.com/]quic://dns.alidns.com/dns-query
 [/agentzh.org/]quic://dns.alidns.com/dns-query
@@ -11995,6 +11998,7 @@ https://adguard.dns.ac0.top/dns-query
 [/attop.com/]quic://dns.alidns.com/dns-query
 [/attri.mobi/]quic://dns.alidns.com/dns-query
 [/attribuly.com/]quic://dns.alidns.com/dns-query
+[/attrifytech.com/]quic://dns.alidns.com/dns-query
 [/atuoyi.com/]quic://dns.alidns.com/dns-query
 [/atwbz.com/]quic://dns.alidns.com/dns-query
 [/atyomi.com/]quic://dns.alidns.com/dns-query
@@ -14415,6 +14419,7 @@ https://adguard.dns.ac0.top/dns-query
 [/bidianer.com/]quic://dns.alidns.com/dns-query
 [/bidingxing.com/]quic://dns.alidns.com/dns-query
 [/bidizhaobiao.com/]quic://dns.alidns.com/dns-query
+[/bidmatrixdsp.com/]quic://dns.alidns.com/dns-query
 [/bidns.net/]quic://dns.alidns.com/dns-query
 [/bidtoolads.com/]quic://dns.alidns.com/dns-query
 [/biduo.cc/]quic://dns.alidns.com/dns-query
@@ -19518,6 +19523,7 @@ https://adguard.dns.ac0.top/dns-query
 [/chiefpharma.com/]quic://dns.alidns.com/dns-query
 [/chieftin.org/]quic://dns.alidns.com/dns-query
 [/chietom.com/]quic://dns.alidns.com/dns-query
+[/chiffonmai.cloud/]quic://dns.alidns.com/dns-query
 [/chihao.com/]quic://dns.alidns.com/dns-query
 [/chihealbio.com/]quic://dns.alidns.com/dns-query
 [/chiheba.com/]quic://dns.alidns.com/dns-query
@@ -23178,6 +23184,7 @@ https://adguard.dns.ac0.top/dns-query
 [/comocloud.net/]quic://dns.alidns.com/dns-query
 [/compal.com/]quic://dns.alidns.com/dns-query
 [/companydns.com/]quic://dns.alidns.com/dns-query
+[/compass-fit.jp/]quic://dns.alidns.com/dns-query
 [/compassedu.hk/]quic://dns.alidns.com/dns-query
 [/compevt.com/]quic://dns.alidns.com/dns-query
 [/compgoo.com/]quic://dns.alidns.com/dns-query
@@ -29111,6 +29118,7 @@ https://adguard.dns.ac0.top/dns-query
 [/dwywood.com/]quic://dns.alidns.com/dns-query
 [/dwywooden.com/]quic://dns.alidns.com/dns-query
 [/dwz.lc/]quic://dns.alidns.com/dns-query
+[/dwz0.cc/]quic://dns.alidns.com/dns-query
 [/dwzhs.com/]quic://dns.alidns.com/dns-query
 [/dwzjd.com/]quic://dns.alidns.com/dns-query
 [/dx-job.com/]quic://dns.alidns.com/dns-query
@@ -30698,6 +30706,7 @@ https://adguard.dns.ac0.top/dns-query
 [/eoacme-dev.com/]quic://dns.alidns.com/dns-query
 [/eoaluminium.com/]quic://dns.alidns.com/dns-query
 [/eobuwieplonline.com/]quic://dns.alidns.com/dns-query
+[/eodeliver.com/]quic://dns.alidns.com/dns-query
 [/eoeandroid.com/]quic://dns.alidns.com/dns-query
 [/eoemarket.com/]quic://dns.alidns.com/dns-query
 [/eoemarket.net/]quic://dns.alidns.com/dns-query
@@ -40562,6 +40571,7 @@ https://adguard.dns.ac0.top/dns-query
 [/hainanruiyuan.com/]quic://dns.alidns.com/dns-query
 [/hainanwangdai.com/]quic://dns.alidns.com/dns-query
 [/hainanyouxi.com/]quic://dns.alidns.com/dns-query
+[/hainanyuanyu.com/]quic://dns.alidns.com/dns-query
 [/hainanyuyue.com/]quic://dns.alidns.com/dns-query
 [/hainanzuojia.com/]quic://dns.alidns.com/dns-query
 [/hainawater.com/]quic://dns.alidns.com/dns-query
@@ -42020,6 +42030,7 @@ https://adguard.dns.ac0.top/dns-query
 [/healthcareyun.com/]quic://dns.alidns.com/dns-query
 [/healthcn.com/]quic://dns.alidns.com/dns-query
 [/healthjd.com/]quic://dns.alidns.com/dns-query
+[/healthlinkiot.com/]quic://dns.alidns.com/dns-query
 [/healthr.com/]quic://dns.alidns.com/dns-query
 [/healthybaike.com/]quic://dns.alidns.com/dns-query
 [/healthych.com/]quic://dns.alidns.com/dns-query
@@ -42572,6 +42583,7 @@ https://adguard.dns.ac0.top/dns-query
 [/heytapimage.com/]quic://dns.alidns.com/dns-query
 [/heytapmobi.com/]quic://dns.alidns.com/dns-query
 [/heytapugc.com/]quic://dns.alidns.com/dns-query
+[/heytapvideomode.com/]quic://dns.alidns.com/dns-query
 [/heytea.com/]quic://dns.alidns.com/dns-query
 [/heythings-iot.com/]quic://dns.alidns.com/dns-query
 [/heytime.com/]quic://dns.alidns.com/dns-query
@@ -45432,6 +45444,7 @@ https://adguard.dns.ac0.top/dns-query
 [/huayun.com/]quic://dns.alidns.com/dns-query
 [/huayunfl.com/]quic://dns.alidns.com/dns-query
 [/huayuzj.com/]quic://dns.alidns.com/dns-query
+[/huazan.com/]quic://dns.alidns.com/dns-query
 [/huazhangautomation.com/]quic://dns.alidns.com/dns-query
 [/huazhanggroup.com/]quic://dns.alidns.com/dns-query
 [/huazhen-gs.com/]quic://dns.alidns.com/dns-query
@@ -54694,6 +54707,7 @@ https://adguard.dns.ac0.top/dns-query
 [/kanshuhai.com/]quic://dns.alidns.com/dns-query
 [/kanshushi.com/]quic://dns.alidns.com/dns-query
 [/kansp.com/]quic://dns.alidns.com/dns-query
+[/kantai8.com/]quic://dns.alidns.com/dns-query
 [/kantao.net/]quic://dns.alidns.com/dns-query
 [/kantianqi.net/]quic://dns.alidns.com/dns-query
 [/kantsuu.com/]quic://dns.alidns.com/dns-query
@@ -57568,6 +57582,7 @@ https://adguard.dns.ac0.top/dns-query
 [/leisu.com/]quic://dns.alidns.com/dns-query
 [/leisu123.com/]quic://dns.alidns.com/dns-query
 [/leisuapi.com/]quic://dns.alidns.com/dns-query
+[/leisudata.com/]quic://dns.alidns.com/dns-query
 [/leisurelypanda.com/]quic://dns.alidns.com/dns-query
 [/leitaibio.com/]quic://dns.alidns.com/dns-query
 [/leiting.com/]quic://dns.alidns.com/dns-query
@@ -62541,6 +62556,8 @@ https://adguard.dns.ac0.top/dns-query
 [/micro-game-client.com/]quic://dns.alidns.com/dns-query
 [/micro-x.net/]quic://dns.alidns.com/dns-query
 [/microad-cn.com/]quic://dns.alidns.com/dns-query
+[/microad.jp/]quic://dns.alidns.com/dns-query
+[/microad.net/]quic://dns.alidns.com/dns-query
 [/microaiav.com/]quic://dns.alidns.com/dns-query
 [/microbeee.com/]quic://dns.alidns.com/dns-query
 [/microbell.com/]quic://dns.alidns.com/dns-query
@@ -62917,6 +62934,7 @@ https://adguard.dns.ac0.top/dns-query
 [/minipacs.com/]quic://dns.alidns.com/dns-query
 [/miniprogramadmin.com/]quic://dns.alidns.com/dns-query
 [/minirizhi.com/]quic://dns.alidns.com/dns-query
+[/miniscloud.com/]quic://dns.alidns.com/dns-query
 [/minisforum.com/]quic://dns.alidns.com/dns-query
 [/minishops.co/]quic://dns.alidns.com/dns-query
 [/miniso.com/]quic://dns.alidns.com/dns-query
@@ -63764,6 +63782,7 @@ https://adguard.dns.ac0.top/dns-query
 [/moxuangenet.com/]quic://dns.alidns.com/dns-query
 [/moyangmoyang.com/]quic://dns.alidns.com/dns-query
 [/moyann.com/]quic://dns.alidns.com/dns-query
+[/moyincloud.com/]quic://dns.alidns.com/dns-query
 [/moyoyo.com/]quic://dns.alidns.com/dns-query
 [/moypk.com/]quic://dns.alidns.com/dns-query
 [/moyubuluo.com/]quic://dns.alidns.com/dns-query
@@ -64917,6 +64936,7 @@ https://adguard.dns.ac0.top/dns-query
 [/nasimobi.com/]quic://dns.alidns.com/dns-query
 [/nasinet.com/]quic://dns.alidns.com/dns-query
 [/naslab.club/]quic://dns.alidns.com/dns-query
+[/nassch.com/]quic://dns.alidns.com/dns-query
 [/nastcorp.com/]quic://dns.alidns.com/dns-query
 [/nasuiyile.com/]quic://dns.alidns.com/dns-query
 [/nasyeo.com/]quic://dns.alidns.com/dns-query
@@ -65728,6 +65748,7 @@ https://adguard.dns.ac0.top/dns-query
 [/nightcity.pub/]quic://dns.alidns.com/dns-query
 [/nightmare.press/]quic://dns.alidns.com/dns-query
 [/nihao.net/]quic://dns.alidns.com/dns-query
+[/nihaocdn.com/]quic://dns.alidns.com/dns-query
 [/nihaodd.com/]quic://dns.alidns.com/dns-query
 [/nihaotv.net/]quic://dns.alidns.com/dns-query
 [/nihaotw.com/]quic://dns.alidns.com/dns-query
@@ -68513,6 +68534,7 @@ https://adguard.dns.ac0.top/dns-query
 [/packsky.com/]quic://dns.alidns.com/dns-query
 [/packtom.com/]quic://dns.alidns.com/dns-query
 [/packty.com/]quic://dns.alidns.com/dns-query
+[/packyapi.com/]quic://dns.alidns.com/dns-query
 [/pacmantwo.com/]quic://dns.alidns.com/dns-query
 [/pacs-plus.com/]quic://dns.alidns.com/dns-query
 [/pactera.com/]quic://dns.alidns.com/dns-query
@@ -71712,6 +71734,7 @@ https://adguard.dns.ac0.top/dns-query
 [/qingyun.com/]quic://dns.alidns.com/dns-query
 [/qingyuntrip.com/]quic://dns.alidns.com/dns-query
 [/qingyunzu.com/]quic://dns.alidns.com/dns-query
+[/qingyxr.com/]quic://dns.alidns.com/dns-query
 [/qingzhanshi.com/]quic://dns.alidns.com/dns-query
 [/qingzhicheng.com/]quic://dns.alidns.com/dns-query
 [/qingzhiwenku.com/]quic://dns.alidns.com/dns-query
@@ -74224,6 +74247,7 @@ https://adguard.dns.ac0.top/dns-query
 [/roadsignads.com/]quic://dns.alidns.com/dns-query
 [/roadtoempress.com/]quic://dns.alidns.com/dns-query
 [/roadwaygroup.com/]quic://dns.alidns.com/dns-query
+[/roai.cloud/]quic://dns.alidns.com/dns-query
 [/roai.shop/]quic://dns.alidns.com/dns-query
 [/roaing.com/]quic://dns.alidns.com/dns-query
 [/robam.com/]quic://dns.alidns.com/dns-query
@@ -74553,6 +74577,7 @@ https://adguard.dns.ac0.top/dns-query
 [/rthpc.com/]quic://dns.alidns.com/dns-query
 [/rtmap.com/]quic://dns.alidns.com/dns-query
 [/rtmobi.cc/]quic://dns.alidns.com/dns-query
+[/rtnsvc.com/]quic://dns.alidns.com/dns-query
 [/rtprc.org/]quic://dns.alidns.com/dns-query
 [/rtrrx.com/]quic://dns.alidns.com/dns-query
 [/rtsaas.com/]quic://dns.alidns.com/dns-query
@@ -77196,6 +77221,7 @@ https://adguard.dns.ac0.top/dns-query
 [/shanglushan.com/]quic://dns.alidns.com/dns-query
 [/shanglv51.com/]quic://dns.alidns.com/dns-query
 [/shangnaxue.net/]quic://dns.alidns.com/dns-query
+[/shangou.com/]quic://dns.alidns.com/dns-query
 [/shangpin.com/]quic://dns.alidns.com/dns-query
 [/shangpinshou.com/]quic://dns.alidns.com/dns-query
 [/shangpo.com/]quic://dns.alidns.com/dns-query
@@ -84352,6 +84378,7 @@ https://adguard.dns.ac0.top/dns-query
 [/tebiefuza.cloud/]quic://dns.alidns.com/dns-query
 [/tebiezhuan.com/]quic://dns.alidns.com/dns-query
 [/teboncapital.com/]quic://dns.alidns.com/dns-query
+[/tec-do.com/]quic://dns.alidns.com/dns-query
 [/tec73.com/]quic://dns.alidns.com/dns-query
 [/tecbbs.com/]quic://dns.alidns.com/dns-query
 [/tecenet.com/]quic://dns.alidns.com/dns-query
@@ -85230,6 +85257,7 @@ https://adguard.dns.ac0.top/dns-query
 [/tianheoil.com/]quic://dns.alidns.com/dns-query
 [/tianhepiano.com/]quic://dns.alidns.com/dns-query
 [/tianheplaza.com/]quic://dns.alidns.com/dns-query
+[/tianheshiye.com/]quic://dns.alidns.com/dns-query
 [/tianhetech.com/]quic://dns.alidns.com/dns-query
 [/tianhongchina.com/]quic://dns.alidns.com/dns-query
 [/tianhonglaser.com/]quic://dns.alidns.com/dns-query
@@ -92485,6 +92513,7 @@ https://adguard.dns.ac0.top/dns-query
 [/wkdimg.com/]quic://dns.alidns.com/dns-query
 [/wkdty.com/]quic://dns.alidns.com/dns-query
 [/wkepu.com/]quic://dns.alidns.com/dns-query
+[/wkfm.net/]quic://dns.alidns.com/dns-query
 [/wkhub.com/]quic://dns.alidns.com/dns-query
 [/wkimg.com/]quic://dns.alidns.com/dns-query
 [/wklken.me/]quic://dns.alidns.com/dns-query
@@ -94959,6 +94988,7 @@ https://adguard.dns.ac0.top/dns-query
 [/xianyang888.com/]quic://dns.alidns.com/dns-query
 [/xianyongyong.com/]quic://dns.alidns.com/dns-query
 [/xianyouhe.com/]quic://dns.alidns.com/dns-query
+[/xianyu.com/]quic://dns.alidns.com/dns-query
 [/xianyuange.com/]quic://dns.alidns.com/dns-query
 [/xianyudanji.net/]quic://dns.alidns.com/dns-query
 [/xianyugame.com/]quic://dns.alidns.com/dns-query
@@ -95275,6 +95305,7 @@ https://adguard.dns.ac0.top/dns-query
 [/xiaopaotec.com/]quic://dns.alidns.com/dns-query
 [/xiaopeiqing.com/]quic://dns.alidns.com/dns-query
 [/xiaopeng.com/]quic://dns.alidns.com/dns-query
+[/xiaopeng.link/]quic://dns.alidns.com/dns-query
 [/xiaophy.com/]quic://dns.alidns.com/dns-query
 [/xiaopi.com/]quic://dns.alidns.com/dns-query
 [/xiaopinchuxing.com/]quic://dns.alidns.com/dns-query
@@ -102253,6 +102284,7 @@ https://adguard.dns.ac0.top/dns-query
 [/yunmianqian.com/]quic://dns.alidns.com/dns-query
 [/yunmoseo.com/]quic://dns.alidns.com/dns-query
 [/yunmoxing.com/]quic://dns.alidns.com/dns-query
+[/yunmu.plus/]quic://dns.alidns.com/dns-query
 [/yunn-tech.com/]quic://dns.alidns.com/dns-query
 [/yunna.me/]quic://dns.alidns.com/dns-query
 [/yunnan.vip/]quic://dns.alidns.com/dns-query
@@ -102724,6 +102756,7 @@ https://adguard.dns.ac0.top/dns-query
 [/yxtidc.com/]quic://dns.alidns.com/dns-query
 [/yxtk.xyz/]quic://dns.alidns.com/dns-query
 [/yxttzb.com/]quic://dns.alidns.com/dns-query
+[/yxtv.online/]quic://dns.alidns.com/dns-query
 [/yxtvg.com/]quic://dns.alidns.com/dns-query
 [/yxuankeji.com/]quic://dns.alidns.com/dns-query
 [/yxun.net/]quic://dns.alidns.com/dns-query
@@ -106473,6 +106506,7 @@ https://adguard.dns.ac0.top/dns-query
 [/zmnh.com/]quic://dns.alidns.com/dns-query
 [/zmnjtwx.com/]quic://dns.alidns.com/dns-query
 [/zmnoa.com/]quic://dns.alidns.com/dns-query
+[/zmoyun.com/]quic://dns.alidns.com/dns-query
 [/zmpal.com/]quic://dns.alidns.com/dns-query
 [/zmqdez.ru/]quic://dns.alidns.com/dns-query
 [/zmqh.com/]quic://dns.alidns.com/dns-query
